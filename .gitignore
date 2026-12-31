@@ -252,3 +252,5 @@ ModelManifest.xml
 .vscode/
 /output/
 /.nuke/temp
+# Local dev container environment variables
+.devcontainer/.env

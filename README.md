@@ -11,6 +11,26 @@ This project aims at describing forms using HTML like syntax and objects.
 
 The idea behind this project is to give opportunity to APIs written in .NET to describe their endpoints (responses and inputs) in an "HTML like way" so clients could **dynamically** generate inputs to push data to a given endpoints.
 
+## Development container
+
+Install Docker and the VS Code Dev Containers extension, then open the repository
+in VS Code and select **Dev Containers: Reopen in Container**. The container
+provides the .NET SDK specified in `global.json`, the .NET 8 runtime, and the
+development tools used by DataFilters. It restores the solution and local
+.NET tools and builds the solution on startup.
+
+The container runs in privileged mode for Docker-in-Docker. A local
+`.devcontainer/.env` file is created if needed; add any environment variables
+there. The configuration also enables Copilot's default auto-approval and
+credential-forwarding settings. See [the dev container scripts](.devcontainer/scripts/README.md)
+for initialization details.
+
+Run the unit tests from the container terminal:
+
+```sh
+dotnet test test/Forms.UnitTests/Candoumbe.Forms.UnitTests.csproj
+```
+
 ## Why
 
 I know what you're thinking : "Open API and swagger already solve this !". Well, yes and no.
