@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import React from 'react'
-import { afterEach, beforeEach, describe, expect, it } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react'
 import { App } from './App'
 
@@ -50,5 +50,22 @@ describe('designer workflow', () => {
     fireEvent.click(screen.getByText('Apply C#'))
     expect((screen.getByLabelText('HTML output') as HTMLTextAreaElement).value).toContain('From C#')
     expect((screen.getByLabelText('JSON source') as HTMLTextAreaElement).value).toContain('"type": 1')
+  })
+  it('copies the current generated HTML and C# outputs', () => {
+    const writeText = vi.fn().mockResolvedValue(undefined)
+    Object.defineProperty(navigator, 'clipboard', { configurable: true, value: { writeText } })
+    render(<App />)
+    fireEvent.click(screen.getByText('Add field'))
+    fireEvent.change(screen.getByLabelText('label'), { target: { value: 'Copied field' } })
+    const html = (screen.getByLabelText('HTML output') as HTMLTextAreaElement).value
+    const csharp = (screen.getByLabelText('C# source') as HTMLTextAreaElement).value
+
+    fireEvent.click(screen.getByRole('button', { name: 'Copy HTML' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Copy C#' }))
+
+    expect(writeText).toHaveBeenNthCalledWith(1, html)
+    expect(writeText).toHaveBeenNthCalledWith(2, csharp)
+    expect(html).toContain('Copied field')
+    expect(csharp).toContain('Copied field')
   })
 })
