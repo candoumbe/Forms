@@ -47,9 +47,9 @@ command_exists() {
 }
 
 # Main configuration section
-log_info "=========================================="
-log_info "DataFilters DevContainer Post-Start Setup"
-log_info "=========================================="
+log_info "==================================="
+log_info "Forms DevContainer Post-Start Setup"
+log_info "==================================="
 
 # Update package manager
 log_info "Updating package manager..."
@@ -102,8 +102,8 @@ else
 fi
 
 # Restore NuGet packages and build
-log_info "Restoring NuGet packages and building DataFilters..."
-./build.sh restore > /dev/null 2>&1
+log_info "Restoring NuGet packages and building Forms..."
+./build.sh compile > /dev/null 2>&1
 log_success "NuGet packages restored and build completed."
 
 # Check if Squad is already initialized in the workspace
