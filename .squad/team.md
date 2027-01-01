@@ -15,6 +15,7 @@
 | Holden | Lead / Architect | Architecture, scope, code review, escalation | Active |
 | Amos | DevOps Engineer | Build system, CI/CD, packaging and tooling stability | Active |
 | Naomi | Tester / QA | Test strategy, validations, edge cases, quality gates | Active |
+| Alex | Frontend Developer | Frontend implementation, UI, accessibility | Active |
 | Scribe | Session Logger | Session summaries and shared team memory | Active |
 | Ralph | Work Monitor | Backlog, work queue, follow-up monitoring | Active |
 

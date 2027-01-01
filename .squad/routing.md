@@ -9,6 +9,7 @@ How to decide who handles what.
 | Architecture & scope | Holden | Major design choices, trade-offs, design direction |
 | Build, tooling, packaging, CI/CD | Amos | Dependency/version management, build scripts, CI setup |
 | Testing & validation | Naomi | Unit tests, edge cases, bug regression checks |
+| Frontend implementation & UI | Alex | User interfaces, accessibility, frontend integration |
 | Code review | Holden | Review PRs, validate architecture fit, quality gates |
 | Session logging | Scribe | Automatic — never needs routing |
 | Backlog & work triage | Ralph | Work queue, status, follow-up monitoring |
