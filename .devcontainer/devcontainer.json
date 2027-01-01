@@ -1,6 +1,6 @@
 {
   "name": "Forms",
-  "image": "mcr.microsoft.com/devcontainers/dotnet:8.0",
+  "image": "mcr.microsoft.com/devcontainers/dotnet:11.0",
   "features": {
     "ghcr.io/devcontainers/features/git:1": {},
     "ghcr.io/devcontainers/features/node:2": {
@@ -12,7 +12,7 @@
       "plugins": "git npm gh"
     },
     "ghcr.io/devcontainers/features/dotnet": {
-      "version": "9.0.321"
+      "version": "11.0.101"
     }
   },
   "containerEnv": {

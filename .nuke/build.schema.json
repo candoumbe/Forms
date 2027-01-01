@@ -1,6 +1,10 @@
 {
   "$schema": "http://json-schema.org/draft-04/schema#",
   "definitions": {
+    "UInt32": {
+      "type": "object",
+      "properties": {}
+    },
     "Host": {
       "type": "string",
       "enum": [
@@ -27,6 +31,7 @@
         "AddGithubRelease",
         "Benchmarks",
         "Changelog",
+        "Chore",
         "Clean",
         "Coldfix",
         "Compile",
@@ -48,10 +53,11 @@
         "Verbose",
         "Normal",
         "Minimal",
-        "Quiet"
+        "Quiet",
+        "Information"
       ]
     },
-    "NukeBuild": {
+    "FalloutBuild": {
       "properties": {
         "Continue": {
           "type": "boolean",
@@ -67,7 +73,7 @@
         },
         "NoLogo": {
           "type": "boolean",
-          "description": "Disables displaying the NUKE logo"
+          "description": "Disables displaying the Fallout logo"
         },
         "Partition": {
           "type": "string",
@@ -105,6 +111,13 @@
         "Verbosity": {
           "description": "Logging verbosity during build execution. Default is 'Normal'",
           "$ref": "#/definitions/Verbosity"
+        },
+        "BuildProjectFile": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "Path to the build project (.csproj) relative to the repository root. Defaults to 'build/_build.csproj' when unset. Read by the Fallout global tool's in-tool runner."
         }
       }
     }
@@ -116,10 +129,14 @@
           "type": "boolean",
           "description": "Indicates if any changes should be stashed automatically prior to switching branch (Default : true)"
         },
+        "ChoreBranchPrefix": {
+          "type": "string",
+          "description": "The name of the chore branch prefix"
+        },
         "CodecovToken": {
           "type": "string",
           "description": "The API key used to push code coverage to CodeCov",
-          "default": "Secrets must be entered via 'nuke :secrets [profile]'"
+          "default": "Secrets must be entered via 'fallout :secrets [profile]'"
         },
         "ConfigName": {
           "type": "string",
@@ -127,11 +144,11 @@
         },
         "Configuration": {
           "type": "string",
-          "description": "Defines the configuration to use when building the application",
           "enum": [
             "Debug",
             "Release"
-          ]
+          ],
+          "description": "Defines the configuration to use when building the application"
         },
         "DeleteLocalOnSuccess": {
           "type": "boolean",
@@ -145,10 +162,14 @@
           "type": "boolean",
           "description": "Indicates to open the pull request as 'draft'"
         },
+        "Filter": {
+          "type": "string",
+          "description": "Filter benchmarks to run by their full name (namespace.typeName.methodName) using glob pattern"
+        },
         "GitHubToken": {
           "type": "string",
           "description": "Token used to create a new release in GitHub",
-          "default": "Secrets must be entered via 'nuke :secrets [profile]'"
+          "default": "Secrets must be entered via 'fallout :secrets [profile]'"
         },
         "IgnoreFailedSources": {
           "type": "boolean",
@@ -158,7 +179,7 @@
           "type": "array",
           "description": "Issues that will be closed once the pull request is completed",
           "items": {
-            "type": "integer"
+            "$ref": "#/definitions/UInt32"
           }
         },
         "Major": {
@@ -172,7 +193,7 @@
         "NugetApiKey": {
           "type": "string",
           "description": "API key used to publish artifacts to Nuget.org",
-          "default": "Secrets must be entered via 'nuke :secrets [profile]'"
+          "default": "Secrets must be entered via 'fallout :secrets [profile]'"
         },
         "SkipConfirmation": {
           "type": "boolean",
@@ -185,7 +206,7 @@
         "StrykerDashboardApiKey": {
           "type": "string",
           "description": "API KEY used to submit mutation report to a stryker dashboard",
-          "default": "Secrets must be entered via 'nuke :secrets [profile]'"
+          "default": "Secrets must be entered via 'fallout :secrets [profile]'"
         },
         "Title": {
           "type": "string",
@@ -194,7 +215,7 @@
       }
     },
     {
-      "$ref": "#/definitions/NukeBuild"
+      "$ref": "#/definitions/FalloutBuild"
     }
   ]
 }
