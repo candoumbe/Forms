@@ -1,4 +1,4 @@
-using Nuke.Common.Tools.GitHub;
+using Fallout.Common.Tools.GitHub;
 
 namespace Candoumbe.Forms.ContinuousIntegration
 {
@@ -7,17 +7,20 @@ namespace Candoumbe.Forms.ContinuousIntegration
     using Candoumbe.Pipelines.Components.NuGet;
     using Candoumbe.Pipelines.Components.Workflows;
 
-    using Nuke.Common;
-    using Nuke.Common.CI;
-    using Nuke.Common.CI.GitHubActions;
-    using Nuke.Common.IO;
-    using Nuke.Common.ProjectModel;
+    using Fallout.Common;
+    using Fallout.Common.CI;
+    using Fallout.Common.CI.GitHubActions;
+    using Fallout.Common.IO;
+    using Fallout.Common.ProjectModel;
+
+    using Project = Fallout.Solutions.Project;
+    using Solution = Fallout.Common.ProjectModel.Solution;
 
     using System;
     using System.Collections.Generic;
     using System.Linq;
 
-    using static Nuke.Common.IO.PathConstruction;
+    using static Fallout.Common.IO.PathConstruction;
 
     /// <summary>
     /// Defines the pipeline used to build the project
@@ -113,7 +116,7 @@ namespace Candoumbe.Forms.ContinuousIntegration
         ]
     )]
 
-    public class Build : EnhancedNukeBuild,
+    public class Build : EnhancedBuild,
         IHaveSourceDirectory,
         IHaveTestDirectory,
         IGitFlowWithPullRequest,
