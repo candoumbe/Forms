@@ -18,6 +18,7 @@
   "containerEnv": {
     "TESTCONTAINERS_RYUK_CONTAINER_PRIVILEGED": "false"
   },
+  "forwardPorts": [5173],
   "initializeCommand": "touch .devcontainer/.env",
   "runArgs": [
     "--privileged",
