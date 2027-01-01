@@ -1,0 +1,49 @@
+{
+  "schema": "squad-agent-provenance/v1",
+  "schema_version": 1,
+  "revision": 1,
+  "generated_at": "1970-01-01T00:00:00.000Z",
+  "agents": {
+    "holden": {
+      "persistent_name": "holden",
+      "universe": "the-expanse",
+      "role": "Lead / Architect",
+      "created_at": "1970-01-01T00:00:00.000Z",
+      "legacy_named": false,
+      "status": "active",
+      "display_name": "holden",
+      "updated_at": "1970-01-01T00:00:00.000Z"
+    },
+    "amos": {
+      "persistent_name": "amos",
+      "universe": "the-expanse",
+      "role": "DevOps Engineer",
+      "created_at": "1970-01-01T00:00:00.000Z",
+      "legacy_named": false,
+      "status": "active",
+      "display_name": "amos",
+      "updated_at": "1970-01-01T00:00:00.000Z"
+    },
+    "naomi": {
+      "persistent_name": "naomi",
+      "universe": "the-expanse",
+      "role": "Tester / QA Engineer",
+      "created_at": "1970-01-01T00:00:00.000Z",
+      "legacy_named": false,
+      "status": "active",
+      "display_name": "naomi",
+      "updated_at": "1970-01-01T00:00:00.000Z"
+    },
+    "scribe": {
+      "persistent_name": "scribe",
+      "universe": "system",
+      "role": "Session Logger",
+      "created_at": "1970-01-01T00:00:00.000Z",
+      "legacy_named": false,
+      "status": "active",
+      "display_name": "scribe",
+      "updated_at": "1970-01-01T00:00:00.000Z"
+    }
+  },
+  "transaction_id": "e0db5f99-b1e0-4c93-a1e1-a4db233137aa"
+}
