@@ -1,18 +1,24 @@
 {
   "assignment_cast_snapshots": {
     "team-roster": {
-      "recorded_at": "2027-01-01T15:16:02.303+00:00",
-      "assignments": {
-        "holden": "Lead / Architect",
-        "amos": "DevOps Engineer",
-        "naomi": "Tester / QA",
-        "alex": "Frontend Developer",
-        "scribe": "Session Logger",
-        "ralph": "Work Monitor"
-      }
+      "created_at": "2027-01-01T15:16:02.303+00:00",
+      "agents": [
+        "holden",
+        "amos",
+        "naomi",
+        "alex",
+        "scribe",
+        "ralph"
+      ],
+      "universe": "the-expanse"
     }
   },
-  "universe_usage_history": [],
-  "transaction_id": "200cb76f-4860-4750-8472-f396a10bc2ff",
-  "registry_revision": 2
+  "universe_usage_history": [
+    {
+      "universe": "the-expanse",
+      "used_at": "2027-01-01T15:16:02.303+00:00"
+    }
+  ],
+  "transaction_id": "794a9832-7e70-4155-ac3d-5e5f86116a4f",
+  "registry_revision": 3
 }

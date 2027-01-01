@@ -1,8 +1,8 @@
 {
   "schema": "squad-agent-provenance/v1",
   "schema_version": 1,
-  "revision": 2,
-  "generated_at": "2027-01-01T15:16:02.303+00:00",
+  "revision": 3,
+  "generated_at": "2027-01-01T16:38:56.670Z",
   "agents": {
     "holden": {
       "persistent_name": "holden",
@@ -53,7 +53,17 @@
       "status": "active",
       "display_name": "alex",
       "updated_at": "2027-01-01T15:16:02.303+00:00"
+    },
+    "ralph": {
+      "persistent_name": "ralph",
+      "universe": "system",
+      "role": "Work Monitor",
+      "created_at": "2027-01-01T15:16:02.303+00:00",
+      "legacy_named": false,
+      "status": "active",
+      "display_name": "ralph",
+      "updated_at": "2027-01-01T15:16:02.303+00:00"
     }
   },
-  "transaction_id": "200cb76f-4860-4750-8472-f396a10bc2ff"
+  "transaction_id": "794a9832-7e70-4155-ac3d-5e5f86116a4f"
 }
