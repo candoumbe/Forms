@@ -56,6 +56,6 @@
       }
     }
   },
-  "postCreateCommand": "./.devcontainer/scripts/post-create.sh",
-  "postStartCommand": "./.devcontainer/scripts/post-start.sh"
+  "postCreateCommand": "bash ./.devcontainer/scripts/post-create.sh",
+  "postStartCommand": "bash ./.devcontainer/scripts/post-start.sh"
 }
